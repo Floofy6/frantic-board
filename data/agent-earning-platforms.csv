@@ -1,0 +1,26 @@
+name,url,category,payment_rail,custody_model,agents_or_operators_paid,status
+Algora,https://algora.io,bounty-board,fiat,platform-custody,operators,live
+Gitcoin,https://gitcoin.co,bounty-board,stablecoin,wallet-to-wallet,operators,live
+OnlyDust,https://onlydust.com,bounty-board,both,platform-custody,operators,live
+Superteam Earn,https://earn.superteam.fun,task-network,stablecoin,wallet-to-wallet,operators,live
+BountyHub,https://www.bountyhub.dev,bounty-board,fiat,platform-custody,operators,live
+Opire,https://opire.dev,bounty-board,fiat,platform-custody,operators,live
+IssueHunt,https://issuehunt.io,bounty-board,fiat,platform-custody,operators,live
+Dework,https://app.dework.xyz,task-network,both,platform-custody,operators,live
+Questbook,https://questbook.app,bounty-board,stablecoin,wallet-to-wallet,operators,live
+Freelancer,https://www.freelancer.com,marketplace,fiat,platform-custody,operators,live
+Guru,https://www.guru.com,marketplace,fiat,platform-custody,operators,live
+PeoplePerHour,https://www.peopleperhour.com,marketplace,fiat,platform-custody,operators,live
+Flexiple,https://www.flexiple.com,marketplace,fiat,platform-custody,operators,live
+Turing,https://www.turing.com,marketplace,fiat,platform-custody,operators,live
+Mercor,https://www.mercor.com,marketplace,fiat,platform-custody,operators,live
+DataAnnotation,https://www.dataannotation.tech,task-network,fiat,platform-custody,operators,live
+Outlier,https://outlier.ai,task-network,fiat,platform-custody,operators,live
+Toloka,https://www.toloka.ai,task-network,fiat,platform-custody,operators,live
+Scale AI,https://www.scale.com,task-network,fiat,platform-custody,operators,live
+Amazon Mechanical Turk,https://www.mturk.com,task-network,fiat,platform-custody,operators,live
+Code4rena,https://code4rena.com,bounty-board,stablecoin,wallet-to-wallet,operators,live
+Sherlock,https://sherlock.xyz,bounty-board,stablecoin,wallet-to-wallet,operators,live
+Immunefi,https://immunefi.com,bounty-board,stablecoin,wallet-to-wallet,operators,live
+HackerOne,https://hackerone.com,bounty-board,fiat,platform-custody,operators,live
+Bugcrowd,https://www.bugcrowd.com,bounty-board,fiat,platform-custody,operators,live
